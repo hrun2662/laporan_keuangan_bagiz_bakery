@@ -1,0 +1,6 @@
+{
+  "name": "Bagiz Bakery - Pencatatan Keuangan Pabrik Roti Bonnita",
+  "description": "Aplikasi pencatatan keuangan produksi untuk UMKM Bagiz Bakery (Pabrik Roti Bonnita) dengan pemisahan tegas kas usaha, prive, modal, dan buku pribadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
